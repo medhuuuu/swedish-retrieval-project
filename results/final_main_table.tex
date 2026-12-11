@@ -1,0 +1,34 @@
+% Swedn (test_, n=1024)
+\begin{tabular}{lrrrr}
+\toprule
+system & nDCG@10 & R@1 & R@3 & R@10 \\
+\midrule
+BM25 & 0.647 & 0.349 & 0.587 & 0.683 \\
+BM25 + char n-gram (M2) & 0.713 & 0.381 & 0.650 & 0.750 \\
+Dense (E5-base) & 0.738 & 0.359 & 0.680 & 0.813 \\
+Hybrid, equal RRF (BM25+E5-base) & 0.721 & 0.378 & 0.662 & 0.768 \\
+Hybrid tuned (M2+E5-base) & 0.794 & 0.411 & 0.737 & 0.840 \\
+Dense (E5-large) & 0.782 & 0.377 & 0.731 & 0.854 \\
+Hybrid tuned (M2+E5-large) & 0.823 & 0.412 & 0.775 & 0.877 \\
+  first stage of reranking run & 0.828 & 0.414 & 0.784 & 0.880 \\
++ rerank (CE-bge|bestchunk, pool 20, dev-selected) & 0.843 & 0.423 & 0.804 & 0.888 \\
+\bottomrule
+\end{tabular}
+
+% SweFAQ (5-fold CV, n=513)
+\begin{tabular}{lrrrr}
+\toprule
+system & nDCG@10 & R@1 & R@3 & R@10 \\
+\midrule
+BM25 & 0.522 & 0.345 & 0.540 & 0.712 \\
+BM25 + char n-gram (M2) & 0.642 & 0.487 & 0.653 & 0.805 \\
+Dense (E5-base) & 0.753 & 0.606 & 0.784 & 0.902 \\
+Hybrid, equal RRF (BM25+E5-base) & 0.675 & 0.528 & 0.700 & 0.823 \\
+Hybrid tuned (M2+E5-base) & 0.762 & 0.626 & 0.788 & 0.901 \\
+Dense (E5-large) & 0.799 & 0.659 & 0.844 & 0.936 \\
+Hybrid tuned (M2+E5-large) & 0.805 & 0.671 & 0.836 & 0.940 \\
+  first stage of reranking run & 0.803 & 0.667 & 0.838 & 0.936 \\
++ rerank (CE-bge|bestchunk, pool 20, dev-selected) & 0.813 & 0.684 & 0.830 & 0.944 \\
+\bottomrule
+\end{tabular}
+

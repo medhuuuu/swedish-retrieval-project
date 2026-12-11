@@ -1,0 +1,76 @@
+
+====================================================================================================
+SWEFAQ | Rerank helps
+====================================================================================================
+Q: Hur betalas ersättningarna ut?   nDCG 0.431 -> 1.0   rel doc: 61 words
+   RELEVANT   : När Försäkringskassan beslutar att du ska få en ersättning betalas pengarna normalt in på ett bankkonto. Du måste därför besöka en bank för att öppna ett konto. För att öppna ett konto måste du kunna identifiera dig. Då behöver du ha ett id-kort (identitetskor
+   TOP1 BEFORE: Nej. Du får bara ersättning från oss om du inte kan få samma hjälpmedel från någon annan, till exempel från regionen. Börja därför med att ta reda på vilka hjälpmedel de erbjuder. Du kan inte få ersättning från oss om du kan få ett tillräckligt bra hjälpmedel 
+   TOP1 AFTER : När Försäkringskassan beslutar att du ska få en ersättning betalas pengarna normalt in på ett bankkonto. Du måste därför besöka en bank för att öppna ett konto. För att öppna ett konto måste du kunna identifiera dig. Då behöver du ha ett id-kort (identitetskor  (relevant? True)
+
+Q: Vi kan inte komma överens trots samarbetssamtal och hjälp från Försäkringskassan, vad ska jag göra?   nDCG 0.431 -> 1.0   rel doc: 48 words
+   RELEVANT   : Du kan vända dig till tingsrätten. Kontakta ett juridiskt ombud för att få veta hur du ska göra. Den andra föräldern kan ansöka om underhållsstöd. Om du inte betalar underhåll för ditt barn för att ni inte kommer överens kan den andra föräldern ansöka om under
+   TOP1 BEFORE: Be företaget om en orderbekräftelse eller ett intyg och skicka in det till Försäkringskassan.
+   TOP1 AFTER : Du kan vända dig till tingsrätten. Kontakta ett juridiskt ombud för att få veta hur du ska göra. Den andra föräldern kan ansöka om underhållsstöd. Om du inte betalar underhåll för ditt barn för att ni inte kommer överens kan den andra föräldern ansöka om under  (relevant? True)
+
+Q: En släkting till mig avled under 2020. Vem ska lämna deklarationen 2021?   nDCG 0.5 -> 1.0   rel doc: 116 words
+   RELEVANT   : En död persons tillgångar och skulder förvaltas av efterlevande maka eller make, arvingarna och eventuell universell testamentstagare. Det är dödsboet som ska lämna Inkomstdeklaration 1. För det år som dödsfallet har skett deklarerar dödsboet både för den inko
+   TOP1 BEFORE: Ett dödsbo ska deklarera för år efter dödsfallsåret om boet är oskiftat och: - har haft inkomst på minst 100 kronor; - har ägt fastighet den 1 januari 2020; - om dödsboet ska betala avkastningsskatt på pensionsmedel eller särskild löneskatt på pensionskostnade
+   TOP1 AFTER : En död persons tillgångar och skulder förvaltas av efterlevande maka eller make, arvingarna och eventuell universell testamentstagare. Det är dödsboet som ska lämna Inkomstdeklaration 1. För det år som dödsfallet har skett deklarerar dödsboet både för den inko  (relevant? True)
+
+
+====================================================================================================
+SWEFAQ | Rerank hurts
+====================================================================================================
+Q: Jag är bosatt i Sverige och har ett uppehållstillstånd. Jag har fått barn, vad gäller för mig?   nDCG 1.0 -> 0.5   rel doc: 38 words
+   RELEVANT   : Om ditt barn behöver uppehållstillstånd i Sverige måste du ansöka om det hos Migrationsverket innan barnbidrag kan börja betalas ut. Du kan få barnbidrag tidigast från och med månaden efter att du har ansökt om uppehållstillstånd för barnet.
+   TOP1 BEFORE: Om ditt barn behöver uppehållstillstånd i Sverige måste du ansöka om det hos Migrationsverket innan barnbidrag kan börja betalas ut. Du kan få barnbidrag tidigast från och med månaden efter att du har ansökt om uppehållstillstånd för barnet.
+   TOP1 AFTER : För att du ska kunna fortsätta att få barnbidrag är det viktigt att du lämnar in en ansökan om förlängt uppehållstillstånd till Migrationsverket innan ditt tidigare tillstånd upphör. Om du: - ansöker om förlängt uppehållstillstånd av samma anledning som ditt t  (relevant? False)
+
+Q: Kan jag äta livsmedel som har kommit i kontakt med röken?   nDCG 1.0 -> 0.5   rel doc: 10 words
+   RELEVANT   : Livsmedel påverkas inte. Skölj frukt och grönsaker i vanlig ordning.
+   TOP1 BEFORE: Livsmedel påverkas inte. Skölj frukt och grönsaker i vanlig ordning.
+   TOP1 AFTER : Du får du i dig sotpartiklar som är retande för luftvägarna om du är nära en brand och andas in tjock rök. Särskilt personer med lungsjukdom kan få besvär av detta.  (relevant? False)
+
+Q: Jag har familjemedlemmar i ett land inom EU/EES eller Schweiz. Vilka uppgifter behöver Försäkringskassan av mig för att utreda om jag kan få barnbidrag från Sverige?   nDCG 1.0 -> 0.631   rel doc: 29 words
+   RELEVANT   : Vi behöver: - familjemedlemmarnas utländska socialförsäkringsnummer; - familjens adress i det andra landet; - dokument som visar din sysselsättning i Sverige, till exempel ett anställningsavtal eller en aktuell lönespecifikation.
+   TOP1 BEFORE: Vi behöver: - familjemedlemmarnas utländska socialförsäkringsnummer; - familjens adress i det andra landet; - dokument som visar din sysselsättning i Sverige, till exempel ett anställningsavtal eller en aktuell lönespecifikation.
+   TOP1 AFTER : Om ditt barn är under 16 år och ska vistas utomlands i mer än sex månader ska du anmäla det till Försäkringskassan. Om barnet flyttar till ett annat EU/EES-land eller Schweiz kan du fortfarande ha rätt till barnbidrag från Sverige. Om barnet flyttar utanför EU  (relevant? False)
+
+
+====================================================================================================
+SWEDN | Rerank helps
+====================================================================================================
+Q: Biskopen som tog ställning   nDCG 0.525 -> 1.0   rel doc: 431 words
+   RELEVANT   : ”Pastor Lind, kan inte pastorn förstå att ni har stört den här allmänna visningen?” Martin Lind sträcker på sig i fåtöljen i hotellfoajén nära järnvägsstationen i Uppsala där vi sitter, och ler när han minns frågan han fick under rättegången mot honom i mars 1
+   TOP1 BEFORE: Så har det då hänt! Kyrkoherden Anders Johansson i Knivsta är en av de första prästerna som träder fram och förklarar att han vägrar att välsigna ett homosexuellt par. Han försvarar sitt handlande med att präster inte måste välsigna det staten vill. Märkligt ä
+   TOP1 AFTER : ”Pastor Lind, kan inte pastorn förstå att ni har stört den här allmänna visningen?” Martin Lind sträcker på sig i fåtöljen i hotellfoajén nära järnvägsstationen i Uppsala där vi sitter, och ler när han minns frågan han fick under rättegången mot honom i mars 1  (relevant? True)
+
+Q: ”?En tunn fernissa av självkritik”   nDCG 0.177 -> 0.613   rel doc: 362 words
+   RELEVANT   : Socialdemokraterna och Miljöpartiet i Stockholms läns landsting har aldrig tvivlat på att Nya Karolinska Solna (NKS), på lång sikt, kommer att bli ett fint sjukhus för de patienter, läkare och forskare som finns där. Dessa medicinska aspekter lyfts förstås ock
+   TOP1 BEFORE: Kristoffer Leandoer ” Huset som Proust byggde. 200 årS fransk modernism” Albert Bonniers förlag ) Kristoffer Leandoer har framstått som en otålig mångsysslare på det litterära fältet, översättare, poet, tidskriftsredaktör, introduktör som hoppar mellan skräckr
+   TOP1 AFTER : Socialdemokraterna och Miljöpartiet i Stockholms läns landsting har aldrig tvivlat på att Nya Karolinska Solna (NKS), på lång sikt, kommer att bli ett fint sjukhus för de patienter, läkare och forskare som finns där. Dessa medicinska aspekter lyfts förstås ock  (relevant? True)
+
+Q: Skolans krav måste ta hänsyn till elevers olikheter   nDCG 0.387 -> 0.798   rel doc: 114 words
+   RELEVANT   : Jag håller med Arne Engström om att många elever som nu slås ut från skolan skulle kunna lära sig mer än de gör nu, om den undervisning de fick utgick från deras egna förutsättningar och inte den norm som representeras av kunskapskraven. Men det finns de eleve
+   TOP1 BEFORE: ?Om det finns något vi i Sverige har anledning att vara stolta över så är det vår idé om en jämlik skola. Tidigt slogs idealet fast: arbetarens och direktörens respektive barn ska få samma möjligheter i livet. Men klyftorna har ökat kraftigt. I dag är Sverige 
+   TOP1 AFTER : Jag håller med Arne Engström om att många elever som nu slås ut från skolan skulle kunna lära sig mer än de gör nu, om den undervisning de fick utgick från deras egna förutsättningar och inte den norm som representeras av kunskapskraven. Men det finns de eleve  (relevant? True)
+
+
+====================================================================================================
+SWEDN | Rerank hurts
+====================================================================================================
+Q: ”Sök upp de unga i riskzonen”   nDCG 0.613 -> 0.307   rel doc: 530 words
+   RELEVANT   : André Norman värvades tidigt till kriminella gäng i Boston. Han dömdes till fängelse för grova våldsbrott. Nu reser han världen runt och berättar om hur vi kan förebygga brott bland unga.
+   TOP1 BEFORE: André Norman vill hela tiden pressa in nya möten i sitt redan späckade schema. Under de tre veckor han var inbjuden av Fryshuset i Stockholm träffade han ungdomar, poliser och socialarbetare från tidig morgon till midnatt. Under hela sin uppväxt använde André 
+   TOP1 AFTER : Förekomsten av karies är dubbelt så vanlig bland barn i socioekonomiskt svaga områden jämfört med välsituerade områden. Därför är det viktigt att fånga upp barn som befinner sig i riskzonen för dålig tandhälsa. Vår ambition är att alla barn ska få växa upp med  (relevant? False)
+
+Q: Början till slutet för ett fritt internet   nDCG 1.0 -> 0.693   rel doc: 439 words
+   RELEVANT   : När Wikileaks förra söndagen började publicera hemligstämplad, amerikansk diplomatisk korrespondens blev internets genomslagskraft uppenbar. Ingen kan längre tvivla på det fria nätets kapacitet. En frihet som nu är hotad. USA:s utrikesminister Hillary Clinton 
+   TOP1 BEFORE: När Wikileaks förra söndagen började publicera hemligstämplad, amerikansk diplomatisk korrespondens blev internets genomslagskraft uppenbar. Ingen kan längre tvivla på det fria nätets kapacitet. En frihet som nu är hotad. USA:s utrikesminister Hillary Clinton 
+   TOP1 AFTER : Europaparlamentet i Strasbourg har i dag beslutat om att fälla det nya direktivet om upphovsrätt på internet. Av alla de närvarande parlamentarikerna röstade 318 mot förslaget och 271 för det. Nu skickas förslaget tillbaka till det rättsliga utskottet för att   (relevant? False)
+
+Q: Miljöministern lovar: Det kommer mera...   nDCG 0.613 -> 0.307   rel doc: 78 words
+   RELEVANT   : Han värjer sig mot påståendet att regeringen ensidigt fokuserar på personbilarna. – Skattehöjningen på bensin och diesel slår ju också mot lastbilarna. Effekten kanske inte blir så stor av en enda höjning, men den ska ses i ett större sammanhang, säger han. – 
+   TOP1 BEFORE: Jag är mycket medveten om lastbilarnas roll. Skattehöjningen i budgeten är bara början, säger miljöminister Andreas Carlgren.
+   TOP1 AFTER : Miljöminister Andreas Carlgren aviserar att regeringen uppnår ett centralt miljömål: Genom att avsätta mark från Sveaskog uppfyller vi riksdagens krav om skydd av skog med höga naturvärden. När alliansregeringen tillträdde fanns inte förutsättningar att uppnå   (relevant? False)
+

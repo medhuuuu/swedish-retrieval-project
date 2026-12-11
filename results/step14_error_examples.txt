@@ -1,0 +1,163 @@
+Saved 64 examples. Count per category:
+ds      category                
+swedn   All fail (Hybrid R@10=0)    8
+        Hybrid beats Dense          8
+        Hybrid hurts vs Dense       8
+        M2 rescues BM25             8
+swefaq  All fail (Hybrid R@10=0)    8
+        Hybrid beats Dense          8
+        Hybrid hurts vs Dense       8
+        M2 rescues BM25             8
+dtype: int64
+
+====================================================================================================
+SWEFAQ | M2 rescues BM25
+====================================================================================================
+Q: Får jag pengar för lördagar och söndagar?   [longest word: söndagar?]   rel doc: 18 words
+   rank of relevant doc -> BM25 84 | M2 1 | Dense 1 | Hybrid 1
+   RELEVANT : Ja, om du skulle ha arbetat lördag och söndag så kan du få ersättning även för dessa dagar.
+   TOP-1    : Ja, om du skulle ha arbetat lördag och söndag så kan du få ersättning även för dessa dagar.  (relevant? True)
+
+Q: Jag har glömt att anmäla, kan jag ansöka ändå?   [longest word: anmäla,]   rel doc: 16 words
+   rank of relevant doc -> BM25 80 | M2 1 | Dense 1 | Hybrid 1
+   RELEVANT : Ja, du ansöker som vanligt. I ansökan får du ange orsaken till varför du glömde anmäla.
+   TOP-1    : Ja, du ansöker som vanligt. I ansökan får du ange orsaken till varför du glömde anmäla.  (relevant? True)
+
+Q: Vad behöver ett läkemedelsrecept innehålla för att kunna användas i ett annat EU/EES-land?   [longest word: läkemedelsrecept]   rel doc: 58 words
+   rank of relevant doc -> BM25 17 | M2 1 | Dense 1 | Hybrid 1
+   RELEVANT : Den här informationen behöver ett recept innehålla: - patientens för- och efternamn (utskrivet) och födelsedatum; - datum när receptet är utfärdat; - läkarens för- och efternamn (utskrivet), yrkestitel, kontaktuppgifter, adress till arbetet (inklusive land) oc
+   TOP-1    : Den här informationen behöver ett recept innehålla: - patientens för- och efternamn (utskrivet) och födelsedatum; - datum när receptet är utfärdat; - läkarens för- och efternamn (utskrivet), yrkestitel, kontaktuppgifter, adress till arbetet (inklusive land) oc  (relevant? True)
+
+
+====================================================================================================
+SWEFAQ | Hybrid beats Dense
+====================================================================================================
+Q: Vad händer med min pension under föräldraledigheten?   [longest word: föräldraledigheten?]   rel doc: 36 words
+   rank of relevant doc -> BM25 245 | M2 7 | Dense 3 | Hybrid 1
+   RELEVANT : När du arbetar sätter arbetsgivaren in pengar till din avtalspension, men inte när du får föräldrapenning. AFA Försäkring kan ta över arbetsgivarens inbetalning till din avtalspension (gäller för dig som är privat- och kooperativt anställd arbetare).
+   TOP-1    : När du arbetar sätter arbetsgivaren in pengar till din avtalspension, men inte när du får föräldrapenning. AFA Försäkring kan ta över arbetsgivarens inbetalning till din avtalspension (gäller för dig som är privat- och kooperativt anställd arbetare).  (relevant? True)
+
+Q: Hur ska dödsbon göra för att få skatteåterbäringen utbetald?   [longest word: skatteåterbäringen]   rel doc: 105 words
+   rank of relevant doc -> BM25 107 | M2 4 | Dense 2 | Hybrid 1
+   RELEVANT : Skatteverket skickar en utbetalningsavi om det inte finns något mottagarkonto registrerat när pengarna ska betalas ut. Du som företräder dödsboet kan anmäla mottagarkonto. Observera att det bara är ett konto som ägs av dödsboet som kan användas som mottagarkon
+   TOP-1    : Skatteverket skickar en utbetalningsavi om det inte finns något mottagarkonto registrerat när pengarna ska betalas ut. Du som företräder dödsboet kan anmäla mottagarkonto. Observera att det bara är ett konto som ägs av dödsboet som kan användas som mottagarkon  (relevant? True)
+
+Q: Jag är svensk medborgare, men bor och är försäkrad utomlands, en så kallad utlandssvensk. Kan jag vaccinera mig i Sverige?   [longest word: utlandssvensk.]   rel doc: 131 words
+   rank of relevant doc -> BM25 2 | M2 1 | Dense 2 | Hybrid 1
+   RELEVANT : Du som är utlandssvensk bör, liksom alla andra, vaccinera dig så nära ditt hem som möjligt. Det för att minska risken för smittspridning i samband med resor. Du som är utlandssvensk och bor i ett EU/EES-land eller i Schweiz kan vaccinera dig i Sverige kostnads
+   TOP-1    : Du som är utlandssvensk bör, liksom alla andra, vaccinera dig så nära ditt hem som möjligt. Det för att minska risken för smittspridning i samband med resor. Du som är utlandssvensk och bor i ett EU/EES-land eller i Schweiz kan vaccinera dig i Sverige kostnads  (relevant? True)
+
+
+====================================================================================================
+SWEFAQ | Hybrid hurts vs Dense
+====================================================================================================
+Q: Om ett samkönat par är gifta och skaffar barn genom assisterad befruktning utomlands, hur funkar det med föräldradagar innan närståendeadoptionen är klar?   [longest word: närståendeadoptionen]   rel doc: 20 words
+   rank of relevant doc -> BM25 389 | M2 63 | Dense 1 | Hybrid 2
+   RELEVANT : Den som föder barnet räknas som juridisk förälder och kan därmed föra över dagar med föräldrapenning till den andra föräldern.
+   TOP-1    : Ja. Kontaktdagar kan också användas av: - den som bor tillsammans med en förälder; - familjehemsförälder (tidigare kallad fosterförälder); - den eller de som tar emot ett barn i syfte att adoptera det; - någon annan person som har den rättsliga vårdnaden om ba  (relevant? False)
+
+Q: Vad är skillnaden mellan e-legitimation och koden på deklarationsblanketten?   [longest word: deklarationsblanketten?]   rel doc: 68 words
+   rank of relevant doc -> BM25 18 | M2 8 | Dense 1 | Hybrid 2
+   RELEVANT : Skatteverket har två olika säkerhetsnivåer. Den ena är säkerhetskoderna som finns på specifikationen till din inkomstdeklaration. Om du enbart ska godkänna de förifyllda uppgifterna i din inkomstdeklaration eller yrka avdrag för resekostnader kan du göra detta
+   TOP-1    : Skatteverket har bedömt att e-legitimationen som banker och Telia utfärdar är en tillräckligt säker lösning för våra e-tjänster. Samma bedömning har även andra myndigheter, kommuner m.fl. gjort, som erbjuder e-tjänster där det krävs en e-legitimation. När du l  (relevant? False)
+
+Q: Jag deklarerar för ett dödsbo. Vilken deklarationsblankett ska dödsboet lämna?   [longest word: deklarationsblankett]   rel doc: 47 words
+   rank of relevant doc -> BM25 309 | M2 5 | Dense 1 | Hybrid 2
+   RELEVANT : Privatpersoner och dödsbon ska deklarera på samma blankett - Inkomstdeklaration 1. Blanketten kommer att vara förifylld med uppgifter om inkomster, inkomsträntor och utdelningar, skuldräntor, tomträttsavgäld och vinst respektive förlust vid försäljning av ande
+   TOP-1    : Ett dödsbo ska deklarera för år efter dödsfallsåret om boet är oskiftat och: - har haft inkomst på minst 100 kronor; - har ägt fastighet den 1 januari 2020; - om dödsboet ska betala avkastningsskatt på pensionsmedel eller särskild löneskatt på pensionskostnade  (relevant? False)
+
+
+====================================================================================================
+SWEFAQ | All fail (Hybrid R@10=0)
+====================================================================================================
+Q: Kan jag vara hemma halva dagar?   [longest word: dagar?]   rel doc: 73 words
+   rank of relevant doc -> BM25 108 | M2 63 | Dense 46 | Hybrid >30
+   RELEVANT : Ja, föräldrapenningen kan betalas ut som hel (100 procent), tre fjärdedels (75 procent), halv (50 procent), en fjärdedels (25 procent) eller en åttondels ersättning (12,5 procent). Men du kan inte välja att ta ut föräldrapenning i någon annan omfattning än jus
+   TOP-1    : Ja, det går bra. Du kan ta ut ersättning för 25, 50 eller 75 procent av din vanliga arbetstid. Du kan alltså ta ut 20 halva dagar istället för 10 hela. Du kan även ta ut 1/8-dels dagar, som motsvarar 12,5 % av normalarbetstiden.  (relevant? False)
+
+Q: Jag ska betala underhållsbidrag för ett barn som bor i ett annat EU-land, men jag har inte råd. Hur ska jag göra?   [longest word: underhållsbidrag]   rel doc: 63 words
+   rank of relevant doc -> BM25 283 | M2 16 | Dense 19 | Hybrid 18
+   RELEVANT : Vi kan hjälpa dig med att ta reda på om du kan ansöka om att ändra ditt underhållsbidrag. I vissa länder kan det kosta pengar att ändra underhållsbidraget och då kan du ansöka om rättshjälp i det landet. Ring till oss på 010 - 115 10 10 om du vill veta mer ell
+   TOP-1    : Du kan vända dig till tingsrätten. Kontakta ett juridiskt ombud för att få veta hur du ska göra. Den andra föräldern kan ansöka om underhållsstöd. Om du inte betalar underhåll för ditt barn för att ni inte kommer överens kan den andra föräldern ansöka om under  (relevant? False)
+
+Q: När och var ska jag söka vård?   [longest word: vård?]   rel doc: 20 words
+   rank of relevant doc -> BM25 351 | M2 452 | Dense 110 | Hybrid >30
+   RELEVANT : Ring genast 112 om du eller ditt barn har svårt att andas eller har andats in brandrök eller het ånga.
+   TOP-1    : Har du frågor eller kommentarer om det som står, kontakta den vårdenhet du besökte. Det kan du göra via telefon eller brev. Du når journal via nätet genom 1177 Vårdguidens e-tjänster. Här kan du även kontakta vården.  (relevant? False)
+
+
+====================================================================================================
+SWEDN | M2 rescues BM25
+====================================================================================================
+Q: ”Regeringen blundar för folkets syn på familjen”   [longest word: ”Regeringen]   rel doc: 472 words
+   rank of relevant doc -> BM25 12 | M2 1 | Dense 1 | Hybrid 1
+   RELEVANT : Få begrepp verkar vara så, om inte förhatliga, så i varje fall gruvligt nedvärderade i det svenska opinionsetablissemanget som begreppet – företeelsen – ”kärnfamilj”. Men denna familjeform, som i FN-deklarationen beskrivs som den ”naturliga” familjen och iblan
+   TOP-1    : Alf Svensson kräver handlingsplan för att rädda mamma-pappa-barn-familjen: Nio av tio svenskar anser att barn har rätt att växa upp i en naturlig familj.Regeringen måste börja lyssna till folket när det gäller familjepolitiken. En ny Sifo-undersökning visar at  (relevant? True)
+
+Q: ”Avtalsförhandlingarna ska fokusera på åren som kommer”   [longest word: ”Avtalsförhandlingarna]   rel doc: 193 words
+   rank of relevant doc -> BM25 1015 | M2 1 | Dense 1 | Hybrid 1
+   RELEVANT : Även om det skett en återhämtning är det alltjämt en bit kvar till de produktionsnivåer som rådde före krisen 2008-2009. När vi nu går in i höstens avtalsförhandlingar måste fokus vara på arbetskostnader och villkor för kommande år, inte för de år som varit, s
+   TOP-1    : Även om det skett en återhämtning är det alltjämt en bit kvar till de produktionsnivåer som rådde före krisen 2008-2009. När vi nu går in i höstens avtalsförhandlingar måste fokus vara på arbetskostnader och villkor för kommande år, inte för de år som varit, s  (relevant? True)
+
+Q: Skräddarsydd utbildning löser sömmerskebrist   [longest word: sömmerskebrist]   rel doc: 324 words
+   rank of relevant doc -> BM25 267 | M2 1 | Dense 1 | Hybrid 1
+   RELEVANT : Det är brist på sömmerskor i Sverige då en stor del av textilproduktionen har flyttat utomlands. Klädtillverkaren Woolpower vill behålla sin produktion i Östersund och har därför startat en sömmerskeutbildning.
+   TOP-1    : Det är brist på sömmerskor i Sverige då en stor del av textilproduktionen har flyttat utomlands. Klädtillverkaren Woolpower vill behålla sin produktion i Östersund och har därför startat en sömmerskeutbildning.  (relevant? True)
+
+
+====================================================================================================
+SWEDN | Hybrid beats Dense
+====================================================================================================
+Q: ”Forskarna räknar med glädjesiffror”   [longest word: glädjesiffror”]   rel doc: 284 words
+   rank of relevant doc -> BM25 1 | M2 1 | Dense 23 | Hybrid 1
+   RELEVANT : De säkert mycket kunniga ekonomerna professor Hans Lööf och lektor Gustav Martinsson hävdar (DN Debatt 8/10) att fler enklare jobb knappast gör att fler flyktingar kommer i arbete. De påstår att i Sverige är sysselsättningsgraden för flyktingar som varit mer ä
+   TOP-1    : De säkert mycket kunniga ekonomerna professor Hans Lööf och lektor Gustav Martinsson hävdar (DN Debatt 8/10) att fler enklare jobb knappast gör att fler flyktingar kommer i arbete. De påstår att i Sverige är sysselsättningsgraden för flyktingar som varit mer ä  (relevant? True)
+
+Q: Búzios.   [longest word: Búzios.]   rel doc: 426 words
+   rank of relevant doc -> BM25 1 | M2 1 | Dense 5 | Hybrid 1
+   RELEVANT : Här samlas det vackra folket arton mils limousineresa från Rio.. För att få busa i fred flydde Brigitte Bardot med sin brasilianska älskare till den okända fiskebyn Búzios. Det var i mitten av sextiotalet och paret hyrde en fiskestuga vid strandkanten en somma
+   TOP-1    : För att få busa i fred flydde Brigitte Bardot med sin brasilianska älskare till den okända fiskebyn Búzios. Det var i mitten av sextiotalet och paret hyrde en fiskestuga vid strandkanten en sommar. Snart kom det vackra folket från Rio de Janeiro efter och gjor  (relevant? True)
+
+Q: ”Många unga får aldrig en ärlig chans att hitta ett jobb”   [longest word: ”Många]   rel doc: 633 words
+   rank of relevant doc -> BM25 1 | M2 1 | Dense 10 | Hybrid 1
+   RELEVANT : Miljöpartiet i Almedalen i dag: Unga arbetslösa ska kunna läsa in gymnasiet med studiemedel utan krav på återbetalning. 5.000 nya utbildningsplatser behövs. Trots ekonomiskt goda tider får många unga svenskar aldrig en ärlig chans att stå på egna ben. Det fakt
+   TOP-1    : Det går bra för svensk ekonomi. Men det betyder tyvärr inte att det går bra för alla. Bland unga som saknar gymnasiekompetens ger inte arbetslösheten vika, trots de goda tiderna. Många får aldrig en ärlig chans att hitta ett jobb och stå på egna ben. Motsvaran  (relevant? True)
+
+
+====================================================================================================
+SWEDN | Hybrid hurts vs Dense
+====================================================================================================
+Q: Skolans krav måste ta hänsyn till elevers olikheter   [longest word: olikheter]   rel doc: 114 words
+   rank of relevant doc -> BM25 9 | M2 22 | Dense 1 | Hybrid 2
+   RELEVANT : Jag håller med Arne Engström om att många elever som nu slås ut från skolan skulle kunna lära sig mer än de gör nu, om den undervisning de fick utgick från deras egna förutsättningar och inte den norm som representeras av kunskapskraven. Men det finns de eleve
+   TOP-1    : ?Om det finns något vi i Sverige har anledning att vara stolta över så är det vår idé om en jämlik skola. Tidigt slogs idealet fast: arbetarens och direktörens respektive barn ska få samma möjligheter i livet. Men klyftorna har ökat kraftigt. I dag är Sverige   (relevant? False)
+
+Q: ”?Varannan har ett yrke som inte behövs om tjugo år”   [longest word: ”?Varannan]   rel doc: 540 words
+   rank of relevant doc -> BM25 1182 | M2 140 | Dense 1 | Hybrid 2
+   RELEVANT : Svensk arbetsmarknad står inför en dramatisk omvälvning. Orsaken är en våg av dator- och robotsystem som ersätter många jobb som bara människor kunnat utföra. En detaljerad granskning av arbetsmomenten i 702 yrken tillämpat på den svenska arbetsmarknaden visar
+   TOP-1    : Någon förskjutning av pensionsåldern behövs inte. Den är redan så utspridd, människor pensionerar sig vid väldigt olika åldrar. Vad som däremot skulle behövas är ett ”horisontråd”. Dit skulle man kunna vända sig några år innan pensioneringen, och kunna få råd   (relevant? False)
+
+Q: Amerikansk splittring   [longest word: Amerikansk]   rel doc: 255 words
+   rank of relevant doc -> BM25 133 | M2 77 | Dense 1 | Hybrid 2
+   RELEVANT : Den utdragna kampen mellan Obama och Clinton har lett till att de tidigare så splittrade republikanerna nu upplever sig som enade.
+   TOP-1    : America first – Donald Trump lovar att göra America strong again. Ordet ”igen” avslöjar vidden av problemet. När han sneglar i backspegeln upptäcker presidenten att Amerika före Trump var starkare än det Amerika han ärvt av Obama (a mess). Förr, fast det sägs   (relevant? False)
+
+
+====================================================================================================
+SWEDN | All fail (Hybrid R@10=0)
+====================================================================================================
+Q: Hon kan få miljonpublik i jul   [longest word: miljonpublik]   rel doc: 372 words
+   rank of relevant doc -> BM25 12 | M2 31 | Dense 82 | Hybrid >30
+   RELEVANT : Hon är en aning försenad till vårt möte på grund av en intervju för en tv-bilaga som drog ut på tiden. Mikaela Knapps ansikte kommer med stor säkerhet att synas på många tidningars tv-sidor och kultursidor de närmaste veckorna. Hon har huvudrollen i den tredel
+   TOP-1    : Peter Birro har etablerat sig som en av landets främsta och mest betydelsefulla manusförfattare – det allra mest spännande med hans skrivande är hans mod, och förmåga, att samtidigt skriva med både sitt brinnande hjärta och sin kloka, rationella hjärna. Det bl  (relevant? False)
+
+Q: Vänner som väcker känslor   [longest word: känslor]   rel doc: 278 words
+   rank of relevant doc -> BM25 293 | M2 399 | Dense 729 | Hybrid >30
+   RELEVANT : Det går att skyllamånga saker på tv-serien ”Sex and the city”. Exempelvis att ett par Manolo Blahnik-skor gick för runt 400 dollar när serien började sändas 1998, och tio år senare länsar ditt bankkonto på åtminstone det dubbla. Eller att det var stört omöjlig
+   TOP-1    : 2009 är året många vill glömma. Lågkonjunkturen ledde till att löneökningarna blev till noll och värst av allt: många miste jobbet. Två svenska toppchefer som varit mitt i känslostormen är socialförsäkringsminister Cristina Husmark Pehrsson och Saabs vd Jan-Åk  (relevant? False)
+
+Q: Nästa match går mot GI   [longest word: Nästa]   rel doc: 328 words
+   rank of relevant doc -> BM25 13 | M2 315 | Dense 134 | Hybrid >30
+   RELEVANT : Paolo Robertos kök är varmt och fullt av barn, böcker och pussar. Den före detta proffsboxaren, politikern, skådespelaren och programledaren, som står vid spisen, lade i fjol ytterligare en titel till de övriga: Kokboksförfattare. Lite otippat kanske. Eller ne
+   TOP-1    : IFK Göteborg träffade ribban, Hammarby prickade stolpen och det saknades inte möjligheter i en match som Bajentränaren Stefan Billborn karaktäriserade som både Hawaii och High chaparral. Men två bra försvar och oförmåga framför mål gjorde att IFK Göteborg efte  (relevant? False)
+
